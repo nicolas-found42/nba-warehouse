@@ -1,0 +1,92 @@
+.postseason-bracket {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(215px, 1fr);
+  gap: 12px;
+  overflow-x: auto;
+  padding: 2px 2px 10px;
+}
+.postseason-round {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.postseason-round h3 {
+  font-size: 14px;
+  margin: 0 0 4px;
+}
+.postseason-series,
+.postseason-pick {
+  border: 1px solid #e8e1d6;
+  border-radius: 7px;
+  padding: 8px;
+  min-width: 0;
+}
+.postseason-series summary,
+.postseason-player-series summary,
+.postseason-pool summary {
+  cursor: pointer;
+}
+.postseason-series-teams {
+  display: inline-grid;
+  vertical-align: top;
+  width: calc(100% - 16px);
+  gap: 5px;
+}
+.postseason-series-teams > span {
+  display: flex;
+  justify-content: space-between;
+  gap: 5px;
+}
+.postseason-series-teams .series-winner {
+  font-weight: 700;
+}
+.postseason-series-body {
+  padding-top: 6px;
+}
+.postseason-series-body .fixture {
+  grid-template-columns: 1fr;
+  gap: 2px;
+}
+.postseason-series-body .fixture > svg {
+  display: none;
+}
+.postseason-series-links {
+  display: grid;
+  gap: 3px;
+}
+.postseason-player-series,
+.postseason-pool {
+  padding: 7px 0;
+  border-top: 1px solid #e8e1d6;
+}
+.postseason-player-series summary strong {
+  display: inline-block;
+  margin-left: 12px;
+}
+.postseason-picks {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr));
+  margin-bottom: 12px;
+}
+.postseason-pick-name {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+.postseason-results {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  list-style: none;
+  padding: 0;
+  margin: 8px 0;
+}
+.filters .postseason-toggle {
+  display: flex;
+  align-items: center;
+}

@@ -1,0 +1,294 @@
+{
+  "dim_season": {
+    "area": "Games, seasons and leagues",
+    "use": "Season navigator and labels for historical seasons and current standings"
+  },
+  "dim_game": {
+    "area": "Games, seasons and leagues",
+    "use": "NBA/BAA game detail with competition, stage, sides, status, attendance and venue"
+  },
+  "fact_game": {
+    "area": "Games, seasons and leagues",
+    "use": "Completed NBA/BAA search result card and score header"
+  },
+  "fact_game_result": {
+    "area": "Games, seasons and leagues",
+    "use": "NBA/BAA canonical final, winner and reported overtime"
+  },
+  "bridge_game_team": {
+    "area": "Games, seasons and leagues",
+    "use": "Game side and team scope for period and box queries"
+  },
+  "game_team_labels": {
+    "area": "Games, seasons and leagues",
+    "use": "Historical side labels and visible fallback status"
+  },
+  "fact_regular_standings": {
+    "area": "Games, seasons and leagues",
+    "use": "NBA/BAA standings, including snapshot kind and date"
+  },
+  "game_all_leagues": {
+    "area": "Games, seasons and leagues",
+    "use": "Shared BAA/NBA/ABA search and calendar"
+  },
+  "game_result_all_leagues": {
+    "area": "Games, seasons and leagues",
+    "use": "Canonical result on cross-league game cards"
+  },
+  "regular_standings_all_leagues": {
+    "area": "Games, seasons and leagues",
+    "use": "Cross-league standings selector"
+  },
+  "fact_game_period_score": {
+    "area": "Games, seasons and leagues",
+    "use": "Team period cells with a cumulative score option"
+  },
+  "game_overtime": {
+    "area": "Games, seasons and leagues",
+    "use": "Observed last period and overtime versus reported overtime"
+  },
+  "fact_team_game_stats": {
+    "area": "Games, seasons and leagues",
+    "use": "Team box and verified totals for attempt reconciliation"
+  },
+  "fact_player_game_stats": {
+    "area": "Games, seasons and leagues",
+    "use": "Player game logs, box values and participation"
+  },
+  "dim_arena": {
+    "area": "Games, seasons and leagues",
+    "use": "Venue reference search and city/country facet with uncertain link kept separate"
+  },
+  "dim_event_edition": {
+    "area": "Games, seasons and leagues",
+    "use": "Event format and edition landing page with evidence link"
+  },
+  "bridge_event_fixture": {
+    "area": "Games, seasons and leagues",
+    "use": "Edition schedule grouped by component and stage"
+  },
+  "event_period_format": {
+    "area": "Games, seasons and leagues",
+    "use": "Special regulation and overtime rules on score displays and scrubbing"
+  },
+  "event_period_score": {
+    "area": "Games, seasons and leagues",
+    "use": "Observed period score with regulation or overtime mode"
+  },
+  "aba_game": {
+    "area": "Games, seasons and leagues",
+    "use": "ABA era game details and schedule"
+  },
+  "aba_game_result": {
+    "area": "Games, seasons and leagues",
+    "use": "ABA canonical final and winner"
+  },
+  "aba_game_key": {
+    "area": "Games, seasons and leagues",
+    "use": "ABA source game identity in evidence drawer"
+  },
+  "aba_regular_standings": {
+    "area": "Games, seasons and leagues",
+    "use": "ABA season standings"
+  },
+  "aba_team_game_stats": {
+    "area": "Games, seasons and leagues",
+    "use": "ABA team box and source-specific field completeness"
+  },
+  "aba_player_game_stats": {
+    "area": "Games, seasons and leagues",
+    "use": "ABA player box, career game log and observed team participation"
+  },
+  "fact_play_event": {
+    "area": "Play, shots and courtside context",
+    "use": "Event list, observed score trace and actor links"
+  },
+  "fact_shot": {
+    "area": "Play, shots and courtside context",
+    "use": "Shot-chart layer with geometry state and source zone labels"
+  },
+  "fact_pbp_field_goal_attempt": {
+    "area": "Play, shots and courtside context",
+    "use": "Verified PBP supplement in attempt source drawer"
+  },
+  "field_goal_attempt": {
+    "area": "Play, shots and courtside context",
+    "use": "Source-filtered attempt stream with a list for unplaced attempts"
+  },
+  "bridge_shot_event": {
+    "area": "Play, shots and courtside context",
+    "use": "Normal event-to-shot source evidence"
+  },
+  "bridge_shot_event_source_v20": {
+    "area": "Play, shots and courtside context",
+    "use": "Archived link evidence and match path"
+  },
+  "shot_event_link": {
+    "area": "Play, shots and courtside context",
+    "use": "One accepted linkage surface for cursor and court selection"
+  },
+  "shot_event_status": {
+    "area": "Play, shots and courtside context",
+    "use": "Link diagnostic visible with an archive-aware caveat"
+  },
+  "dim_official": {
+    "area": "Play, shots and courtside context",
+    "use": "Officials directory and individual crew assignment history"
+  },
+  "fact_game_official": {
+    "area": "Play, shots and courtside context",
+    "use": "Game crew and its recorded source"
+  },
+  "fact_starting_lineup": {
+    "area": "Play, shots and courtside context",
+    "use": "First five and provenance where observed, with partial states"
+  },
+  "fact_inactive_player": {
+    "area": "Play, shots and courtside context",
+    "use": "Official inactive evidence in postgame context"
+  },
+  "fact_rotation_stint": {
+    "area": "Play, shots and courtside context",
+    "use": "Player in/out lanes where covered, with unavailable metrics retained in records"
+  },
+  "dim_person": {
+    "area": "Players, teams and careers",
+    "use": "Person search, career page and stable link"
+  },
+  "person_source_id": {
+    "area": "Players, teams and careers",
+    "use": "Provider ID chips and identity drawer"
+  },
+  "synthetic_person": {
+    "area": "Players, teams and careers",
+    "use": "Warehouse-assigned identity explanation and disambiguation"
+  },
+  "dim_team": {
+    "area": "Players, teams and careers",
+    "use": "Team directory and stable franchise links"
+  },
+  "dim_team_version": {
+    "area": "Players, teams and careers",
+    "use": "Effective-dated names, locations, arena, division and conference"
+  },
+  "team_source_id": {
+    "area": "Players, teams and careers",
+    "use": "Source and season identity browser with league scope"
+  },
+  "synthetic_team": {
+    "area": "Players, teams and careers",
+    "use": "Warehouse-assigned team identity and origin"
+  },
+  "fact_franchise_history": {
+    "area": "Players, teams and careers",
+    "use": "Franchise era summaries with overlapping aggregates labelled"
+  },
+  "bridge_player_team_season": {
+    "area": "Players, teams and careers",
+    "use": "Season roster and jersey/position context where published"
+  },
+  "fact_roster_spell": {
+    "area": "Players, teams and careers",
+    "use": "Career team intervals with explicit date basis"
+  },
+  "fact_transaction": {
+    "area": "Players, teams and careers",
+    "use": "Event timeline with reported date, description and source"
+  },
+  "bridge_transaction_party": {
+    "area": "Players, teams and careers",
+    "use": "Movement roles and links to teams, people and coach records"
+  },
+  "fact_coach_season": {
+    "area": "Players, teams and careers",
+    "use": "Season coaching changes, stint records and team context"
+  },
+  "fact_draft_pick": {
+    "area": "Players, teams and careers",
+    "use": "Draft board with unranked historical picks and origin organization"
+  },
+  "fact_draft_combine": {
+    "area": "Players, teams and careers",
+    "use": "Combine measurements and test-family record detail"
+  },
+  "fact_award_vote": {
+    "area": "Players, teams and careers",
+    "use": "Voting comparison with ballots, placement and unresolved person/league labels"
+  },
+  "fact_player_honor": {
+    "area": "Players, teams and careers",
+    "use": "Honors timeline and award source context"
+  },
+  "fact_all_star_selection": {
+    "area": "Players, teams and careers",
+    "use": "Selection, squad and replacement history"
+  },
+  "fact_player_award": {
+    "area": "Players, teams and careers",
+    "use": "Weekly, monthly and season award records with source period and subtype"
+  },
+  "fact_player_salary": {
+    "area": "Players, teams and careers",
+    "use": "Reported nominal salary by season and team with source agreement"
+  },
+  "nba_schedule_fixture": {
+    "area": "Availability and schedule",
+    "use": "Schedule capture history with observed timestamp and source"
+  },
+  "pregame_fixture": {
+    "area": "Availability and schedule",
+    "use": "Current fixture list including fixtures awaiting the results release"
+  },
+  "injury_report_snapshot": {
+    "area": "Availability and schedule",
+    "use": "Document and status history with team notices and unresolved names"
+  },
+  "injury_report_final_pregame": {
+    "area": "Availability and schedule",
+    "use": "Last eligible injury report beside later participation, on recap only"
+  },
+  "injury_report_team_name": {
+    "area": "Availability and schedule",
+    "use": "Alias provenance in report and identity evidence"
+  },
+  "pregame_fixture_at": {
+    "area": "Availability and schedule",
+    "use": "Replay of the known schedule with explicit fallback indicators"
+  },
+  "roster_at": {
+    "area": "Availability and schedule",
+    "use": "Published roster at cutoff, including unresolved identities and availability timestamp"
+  },
+  "injury_report_at": {
+    "area": "Availability and schedule",
+    "use": "Whole team injury snapshot at cutoff and identity/source detail"
+  },
+  "injury_name_key": {
+    "area": "Availability and schedule",
+    "use": "Roster name normalization used by the injury resolver"
+  },
+  "injury_printed_name_key": {
+    "area": "Availability and schedule",
+    "use": "Printed name normalization used by the injury resolver"
+  },
+  "injury_team_code": {
+    "area": "Availability and schedule",
+    "use": "Provider abbreviation normalization used by fixture matching"
+  },
+  "injury_team_id": {
+    "area": "Availability and schedule",
+    "use": "Fixture-context team resolver used in report evidence"
+  },
+  "fact_tracking_season": {
+    "area": "Season analysis",
+    "use": "Season/team/player metric browser with metric-family and JSON payload"
+  },
+  "fact_player_season_estimated": {
+    "area": "Season analysis",
+    "use": "Estimated season rates with their team, season and attribution context"
+  },
+  "fact_season_matchup": {
+    "area": "Season analysis",
+    "use": "Directional offense\u2013defense matchup comparison within the observed season"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Basketball Atlas",
+  "version": "0.1.0",
+  "identifier": "vip.basketballatlas.desktop",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://127.0.0.1:1455",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist",
+    "beforeBundleCommand": "node scripts/stage-duckdb.mjs"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "Basketball Atlas",
+        "width": 1400,
+        "height": 910,
+        "minWidth": 760,
+        "minHeight": 620,
+        "center": true,
+        "titleBarStyle": "Overlay",
+        "hiddenTitle": true,
+        "trafficLightPosition": {
+          "x": 18,
+          "y": 22
+        }
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; connect-src ipc: http://ipc.localhost; font-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "app",
+    "icon": [
+      "icons/icon.png",
+      "icons/icon.icns"
+    ],
+    "macOS": {
+      "files": {
+        "Frameworks/libduckdb.dylib": "vendor/libduckdb.dylib"
+      },
+      "signingIdentity": "-",
+      "hardenedRuntime": false
+    }
+  }
+}

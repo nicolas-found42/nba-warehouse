@@ -1,0 +1,41 @@
+.shooting-note,.shooting-game-tag { color: var(--muted); font-size: 12px; margin: 0 0 14px; line-height: 1.5; }
+.shooting-game-tag { display: flex; flex-wrap: wrap; gap: 12px; }
+.shooting-filters .filters { margin: 0; }
+.shooting-filters details { border-top: 1px solid var(--border); margin-top: 13px; padding-top: 10px; }
+.shooting-filters details > .filters { margin-top: 10px; }
+.shooting-filters summary,.shooting-cell-list summary,.shooting-tracking summary { cursor: pointer; color: var(--muted); font-size: 13px; }
+.shooting-filters .shooting-baseline { border-top: 1px solid var(--border); margin-top: 12px; padding-top: 10px; }
+.shooting-filters input.shooting-number { width: 100px; }
+.shooting-filters label.shooting-check { display: flex; align-items: center; min-height: 34px; width: fit-content; }
+.shooting-person { position: relative; }
+.shooting-search-list { position: absolute; z-index: 2; display: grid; min-width: 200px; max-height: 280px; overflow: auto; top: 100%; background: var(--panel); border: 1px solid var(--border); box-shadow: 0 8px 22px #211e1b18; }
+.shooting-search-list button { justify-content: space-between; border: 0; text-align: left; }
+.shooting-search-list button:hover { background: #efe8dd; }
+.shooting-search-list small { color: var(--muted); }
+.shooting-map-layout,.shooting-tracking-layout { display: grid; grid-template-columns: minmax(0, 520px) minmax(160px, 1fr); gap: 18px; align-items: start; }
+.shooting-map-note,.tracking-frame { display: grid; gap: 12px; align-content: start; line-height: 1.5; font-size: 13px; }
+.shooting-map-note h3,.tracking-frame h3 { font: 700 26px/1 var(--display); }
+.shooting-map-controls label,.shooting-tracking label { display: grid; gap: 4px; color: var(--muted); font-size: 11px; }
+.shooting-court { width: 100%; max-height: 600px; background: #f3e7d4; border: 1px solid #d6c1a8; border-radius: 4px; }
+.shooting-court-floor { fill: #f3e7d4; }
+.shooting-court-lines { stroke: #867460; stroke-width: 1.5; pointer-events: none; }
+.shooting-court-cell { cursor: pointer; }
+.shooting-court-cell:hover { stroke: #211e1b; stroke-width: 2; }
+.shooting-cell-list,.shooting-tracking details { margin-top: 12px; }
+.shooting-cell-list > .table-scroll,.shooting-tracking details > .table-scroll { margin-top: 10px; }
+.shooting-text-button { text-align: left; color: var(--accent); background: none; border: 0; border-radius: 2px; padding: 0; text-decoration: underline; text-decoration-color: #b49c8f; text-underline-offset: 2px; }
+.shooting-pager { display: flex; align-items: center; justify-content: end; gap: 9px; margin-top: 12px; color: var(--muted); font-size: 12px; }
+.shooting-import-actions { display: flex; flex-wrap: wrap; justify-content: end; gap: 6px; }
+.shooting-import-status { display: flex; flex-wrap: wrap; gap: 15px 25px; margin: 0; }
+.shooting-import-status dt { color: var(--muted); font-size: 12px; }
+.shooting-import-status dd { margin: 4px 0 0; font-size: 14px; }
+.tracking-scrubber { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 14px; color: var(--muted); font-size: 12px; }
+.tracking-scrubber label { flex: auto; min-width: 100px; }
+.tracking-scrubber input { width: 100%; accent-color: var(--accent); }
+.tracking-home circle,.tracking-away circle { stroke: #fff8eb; stroke-width: 2; }
+.tracking-home circle { fill: #a33b26; }
+.tracking-away circle { fill: #276c61; }
+.tracking-home text,.tracking-away text { fill: #211e1b; font: 600 12px sans-serif; paint-order: stroke; stroke: #f9f0e2; stroke-width: 3; }
+.tracking-ball { fill: #e39135; stroke: #442d12; stroke-width: 1; }
+.tracking-trail { fill: none; stroke: #a26419; stroke-width: 3; stroke-linecap: round; }
+@media (max-width: 860px) { .shooting-map-layout,.shooting-tracking-layout { grid-template-columns: minmax(0,1fr); } }

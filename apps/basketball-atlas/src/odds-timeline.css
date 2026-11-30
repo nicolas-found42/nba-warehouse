@@ -1,0 +1,17 @@
+.odds-controls { margin-bottom: .75rem; }
+.odds-controls label { min-width: 0; max-width: 100%; }
+.odds-controls select { max-width: min(100%, 32rem); overflow: hidden; text-overflow: ellipsis; }
+.replay-summary.odds-summary { grid-template-columns: repeat(auto-fit, minmax(min(8.5rem, 100%), 1fr)); }
+.odds-plot { margin: .9rem 0; padding: .75rem; border: 1px solid var(--border); border-radius: 5px; }
+.odds-plot figcaption, .odds-axis, .odds-legend { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem; font-size: .78rem; }
+.odds-axis { color: var(--muted); }
+.odds-plot svg { display: block; width: 100%; }
+.odds-grid line { stroke: var(--border); }
+.odds-grid text { fill: var(--muted); font-size: 13px; }
+.odds-side-0 { color: var(--accent); }
+.odds-side-1 { color: #27685c; }
+.odds-side-0 circle { fill: currentColor; }
+.odds-side-1 circle { fill: none; stroke: currentColor; stroke-width: 1.6; }
+.odds-legend > span::before { content: ""; display: inline-block; width: .55rem; height: .55rem; margin-right: .25rem; border: 1px solid currentColor; border-radius: 50%; }
+.odds-legend > .odds-side-0::before { background: currentColor; }
+.odds-pages { margin-bottom: .65rem; }
